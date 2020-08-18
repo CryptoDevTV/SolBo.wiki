@@ -31,6 +31,8 @@ export PATH=$PATH:$HOME/dotnet-arm32
 ```
 - Robimy szybki test komendą `dotnet –info` efektem powinno być: 
 
+![](https://github.com/CryptoDevTV/SolBo/blob/master/Docs/images/solbo_rpi_dotnet_info.png)
+
 - Instalacja i uruchomienie Solbo:
 ```
 git clone https://github.com/CryptoDevTV/SolBo
@@ -39,4 +41,7 @@ dotnet build *csproj
 dotnet run
 ```
 
+![](https://github.com/CryptoDevTV/SolBo/blob/master/Docs/images/solbo_rpi_run.jpg)
+
+Autor: **Grzegorz**
 
