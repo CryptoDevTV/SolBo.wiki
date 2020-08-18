@@ -1,1 +1,1 @@
-Welcome to the SolBo wiki!
+Witaj w bazie wiedzy projektu Solbo
