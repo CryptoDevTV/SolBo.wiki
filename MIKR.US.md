@@ -1,4 +1,8 @@
-Po założeniu konta w serwisie [MIKR.US](https://mikr.us/?r=b620) i zalogowaniu się poprzez `SSH` na swojego VPS, należy wykonać kolejno poniższe komendy, lub zapisać plik jako skrypt i go uruchomić:
+Po założeniu konta w serwisie [MIKR.US](https://mikr.us/):
+- [Reflink Tadzia](https://mikr.us/)
+- [Reflink Tomka](https://mikr.us/?r=b620)
+
+ i zalogowaniu się poprzez `SSH` na swojego VPS, należy wykonać kolejno poniższe komendy, lub zapisać plik jako skrypt i go uruchomić:
 
 ```
 #!/bin/bash -x
