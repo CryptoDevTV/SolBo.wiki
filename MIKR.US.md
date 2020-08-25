@@ -35,3 +35,5 @@ Efekt poprawnego uruchomienia bota na tym VPS:
 ![](https://github.com/CryptoDevTV/SolBo/blob/master/Docs/images/solbo_mikrus.PNG)
 
 **Aktualny koszt serwera to 35zł/rok (tak, dobrze przeczytałeś - za rok)**
+
+Autor: **Tadziu**
